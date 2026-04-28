@@ -5,6 +5,7 @@
 !*.c
 !*.scr
 !*.sh
+!*.pdf
 !.gitignore
 
 
